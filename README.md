@@ -101,6 +101,16 @@ Read the complete tutorial on [Dev.to](https://dev.to/spinov001) with charts, al
 
 Built by [Spinov001](https://github.com/Spinov001) | [Portfolio](https://spinov001.github.io) | [Dev.to](https://dev.to/spinov001)
 
+
+
+---
+
+## Author
+
+Built by Alex Spinov — production-grade web scrapers and data tools.
+
+- [88+ scrapers on Apify](https://apify.com/knotless_cadence) | Email: **spinov001@gmail.com**
+
 ## License
 
 MIT
